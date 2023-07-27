@@ -15,6 +15,7 @@ cd EaglerCraft-Installer
 Start the script!
 
 ```
-bash installer.sh
+chmod a+x script.sh && chmod 775 firewall+portforward.sh
+bash script.sh && bash firewall+portforward.sh
 ```
 
